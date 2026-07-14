@@ -1,81 +1,87 @@
-# 🛍️ My-Store (SPM Project)
+# 🛍️ My-Store
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Frontend-Next.js-black?style=for-the-badge&logo=next.js" />
   <img src="https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge&logo=node.js" />
   <img src="https://img.shields.io/badge/Database-MongoDB-brightgreen?style=for-the-badge&logo=mongodb" />
 </p>
 
-A full-stack e-commerce web application built using **Next.js**, **Node.js**, and **MongoDB**. It provides authentication, product management, admin dashboard, and email services with a clean modular architecture.
+## 📖 Overview
 
----
+My-Store is a full-stack e-commerce web application developed as a **Software Project Management (SPM)** semester project. The application provides user authentication, product management, an administrative dashboard, and email integration while following a modular architecture.
 
-✨ Features:
-- JWT Authentication (Login/Register)
-- Product & Category Management
-- Admin Dashboard for control panel
-- Quote / Request handling system
-- Email integration using SendGrid
-- REST API backend with Express
-- Responsive UI using Tailwind CSS
+## ✨ Features
 
----
+- User Authentication (JWT)
+- Product Management
+- Category Management
+- Admin Dashboard
+- Quote & Request Management
+- Email Integration (SendGrid)
+- RESTful API using Express.js
+- Responsive UI with Tailwind CSS
 
-🧰 Tech Stack:
-Frontend: Next.js, React, Tailwind CSS  
-Backend: Node.js, Express.js  
-Database: MongoDB  
-Auth: JWT  
-Email Service: SendGrid  
+## 🛠️ Tech Stack
 
----
+- **Frontend:** Next.js, React, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Authentication:** JWT
+- **Email:** SendGrid
 
-📁 Project Structure:
-SPM-Harmain/
-├── Backend/ → Node.js + Express API (controllers, models, routes, middlewares)
-├── frontend/ → Next.js application (pages, components, styles, public)
-├── Docs & Templates/ → Project documentation (reports, retrospectives, etc.)
+## 📂 Project Structure
 
----
+```
+Backend/
+frontend/
+Docs & Templates/
+```
 
-🚀 Setup Instructions:
+## 🚀 Getting Started
 
-Clone repository:
-git clone https://github.com/harman-dev1/My-Store.git  
-cd My-Store  
+### Clone
 
-Backend setup:
-cd Backend  
-npm install  
+```bash
+git clone https://github.com/saboor-dev17/My-Store.git
+```
 
-Create Backend .env file:
-MONGO_URI=your_mongodb_uri  
-JWT_SECRET=your_secret_key  
-SENDGRID_API_KEY=your_sendgrid_key  
+### Backend
 
-Run backend:
-npm start  
+```bash
+cd Backend
+npm install
+npm start
+```
 
-Frontend setup:
-cd frontend  
-npm install  
+### Frontend
 
-Create frontend .env.local:
-NEXT_PUBLIC_API_URL=http://localhost:5000  
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-Run frontend:
-npm run dev  
+## 🔒 Environment Variables
 
----
+Create the required `.env` files before running the application.
 
-🔐 Important Notes:
-- node_modules is NOT included because it is auto-generated using npm install
-- .env files are excluded for security reasons
-- You must create your own .env files before running the project
+Backend:
 
----
+```
+MONGO_URI=
+JWT_SECRET=
+SENDGRID_API_KEY=
+```
 
-👨‍💻 Author:
-Harman Iftikhar  
-Full Stack Developer  
+Frontend:
+
+```
+NEXT_PUBLIC_API_URL=http://localhost:5000
+```
+
+## 👥 Team
+
+This project was developed as part of a university Software Project Management (SPM) course by our project group.
+
+Repository maintained by **Abdul Saboor**.
